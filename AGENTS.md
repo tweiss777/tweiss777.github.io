@@ -23,6 +23,7 @@ For every change made, run the following commands to ensure the code conforms to
 ```bash
     yarn build # builds project
     yarn lint # Linting
+    yarn prettier # Formatting
 
 ```
 
@@ -30,7 +31,6 @@ Rules:
 
 - Run the loop yourself from the repo root after every code change, before you finish. Do not hand it back to the user.
 - Run the commands in the order above. If one fails, stop, fix the cause, and start again from `yarn build`.
-- `yarn format` rewrites files. If it changes anything, run `npm run lint` and `npm run build` again. The loop is done only when all three succeed and format leaves no further diff.
-- Fix the underlying issue. Do not add `biome-ignore` comments, skip the build, or weaken types to force a green loop.
+- `yarn prettier` rewrites files. If it changes anything, run `yarn lint` and `yarn build` again. The loop is done only when all three succeed and format leaves no further diff.
 - If you cannot get the loop green, say which command failed and paste the error. Do not claim the change is done.
 - If an integration breaks an existing test, understand the breaking change and fix the integration. Do not modify the test unless that is necessary.
