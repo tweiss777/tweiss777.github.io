@@ -1,66 +1,72 @@
-type Service = {
-    title: string;
-    description: string;
-    bullets?: string[];
+export type Service = {
+  title: string;
+  description: string;
+  bullets?: string[];
 };
 
-type ServicesSection = {
-    title: string;
-    services: Service[];
-    closing: string;
+export type ServicesSection = {
+  title: string;
+  services: Service[];
+  closing: string;
 };
 
 export const servicesOffered: ServicesSection = {
-    title: "Services I Offer",
-    services: [
-        {
-            title: "Front-End Development",
-            description:
-                "Building modern, responsive user interfaces using React, TypeScript, and modern UI libraries.",
-            bullets:[
-                "Performanced focused",
-                "Clean and reponsive design",
-                "Intuitive user experiences that scale across devices."
-
-            ]
-        },
-        {
-            title: "Back-End Development & APIs",
-            description:
-                "Designing and developing robust backend systems and APIs to handle business logic, integrations, and data processing. Built for:",
-            bullets: [
-                "Reliability",
-                "Scalability",
-                "Long-term maintainability."
-            ]
-        },
-        {
-            title: "Full-Stack Application Development",
-            description:
-                "End-to-end development from concept to deployment. I build complete applications with clean architecture, seamless frontend/backend integration, and production-ready performance."
-        },
-        {
-            title: "Cloud & DevOps Support",
-            description:
-                "Supporting development with hands-on experience in cloud infrastructure and DevOps practices.",
-            bullets: [
-                "Deploying containerized applications using AWS ECS",
-                "Configuring Application Load Balancers (ALB)",
-                "Working within VPCs (networking, security, infrastructure)",
-                "Managing Docker-based environments"
-            ]
-        },
-        {
-            title: "Integrations & Automation",
-            description:
-                "Building integrations between third-party services and automating workflows to improve efficiency and reduce manual overhead."
-        },
-        {
-            title: "Internal Tools & Dashboards",
-            description:
-                "Developing custom admin panels, dashboards, and internal tools to support business operations and decision-making."
-        }
-    ],
-    closing:
-        "I focus on delivering clean, scalable solutions that are built to run reliably in real-world production environments."
+  title: 'How I can help',
+  services: [
+    {
+      title: 'Front-End Development',
+      description:
+        'Modern, responsive interfaces in React and TypeScript — performance-focused and consistent across devices.',
+      bullets: [
+        'Performance focused',
+        'Clean and responsive design',
+        'Intuitive user experiences that scale across devices.',
+      ],
+    },
+    {
+      title: 'Back-End & APIs',
+      description:
+        'Robust APIs and business logic built for reliability, scalability and long-term maintainability.',
+      bullets: ['Reliability', 'Scalability', 'Long-term maintainability.'],
+    },
+    {
+      title: 'Full-Stack Apps',
+      description:
+        'Concept to deployment, with clean architecture and production-ready performance.',
+      bullets: [
+        'End-to-end development from concept to deployment',
+        'Clean architecture and seamless frontend/backend integration',
+        'Production-ready performance',
+      ],
+    },
+    {
+      title: 'Cloud & DevOps',
+      description:
+        'Containerized deploys on AWS ECS, load balancers, VPC networking and Docker environments.',
+      bullets: [
+        'Deploying containerized applications using AWS ECS',
+        'Configuring Application Load Balancers (ALB)',
+        'Working within VPCs (networking, security, infrastructure)',
+        'Managing Docker-based environments',
+      ],
+    },
+    {
+      title: 'Integrations & Automation',
+      description:
+        'Connecting third-party services and automating workflows to cut manual overhead.',
+      bullets: [
+        'Building integrations between third-party services',
+        'Automating workflows to improve efficiency and reduce manual overhead',
+      ],
+    },
+    {
+      title: 'Internal Tools & Dashboards',
+      description: 'Admin panels and dashboards that support day-to-day operations and decisions.',
+      bullets: [
+        'Custom admin panels and dashboards',
+        'Internal tools for business operations and decision-making',
+      ],
+    },
+  ],
+  closing: 'I focus on clean, scalable solutions built to run reliably in real-world production.',
 };

@@ -1,45 +1,37 @@
-import WorkCard from "./Components/WorkCard";
-import WorkCardGroup from "./Components/WorkCardGroup";
-import ExperienceHeader from "./Components/ExperienceHeader";
-import DetailedWorkExperience from "../DetailedWorkExperience/DetailedWorkExperience";
-import workExperience from "../../data/workExperience";
-import { useState } from "react";
-import Modal from "../Modal/Modal";
+import { useState } from 'react';
+import { experience, type ExperienceItem } from '../../data/experience';
+import Dialog from '../ui/Dialog';
+import Reveal from '../ui/Reveal';
+import SectionHeading from '../ui/SectionHeading';
+import DetailedWorkExperience from '../DetailedWorkExperience/DetailedWorkExperience';
+import ExperienceCard from './Components/ExperienceCard';
+
 export default function Experience() {
-  const [currentWork, setCurrentWork] = useState<any>(null);
-  function handleOnClick(work: any) {
-      setCurrentWork(work);
-    }
+  const [currentWork, setCurrentWork] = useState<ExperienceItem | null>(null);
 
   return (
-    <>
-      <ExperienceHeader />
-      {currentWork && (
-        <Modal
-          onClose={() => setCurrentWork(null)}
-        >
-            <DetailedWorkExperience {...currentWork} >
-                {currentWork.description}
-              </DetailedWorkExperience>
-        </Modal>
-      )}
-      <div>
-        <WorkCardGroup>
-          {workExperience.map((work, i) => (
-            <WorkCard
-              index={i + 1}
-              handleOnClick={handleOnClick}
-              key={i}
-              name={work.name}
-              position={work.position}
-              date={work.date}
-              company_img={work.company_img}
-              cardMargin={work.cardMargin}
-              description={work.description}
-            />
-          ))}
-        </WorkCardGroup>
+    <section id="experience" className="section-shell" aria-labelledby="experience-title">
+      <Reveal>
+        <SectionHeading
+          sectionNum="03 / experience"
+          title="Where I've worked"
+          titleId="experience-title"
+        />
+      </Reveal>
+
+      <div className="ml-2 mt-8 flex flex-col border-l border-blue/30">
+        {experience.map((work) => (
+          <Reveal key={`${work.company}-${work.date}`}>
+            <ExperienceCard work={work} onViewDetails={() => setCurrentWork(work)} />
+          </Reveal>
+        ))}
       </div>
-    </>
+
+      {currentWork && (
+        <Dialog titleId="experience-dialog-title" onClose={() => setCurrentWork(null)}>
+          <DetailedWorkExperience work={currentWork} titleId="experience-dialog-title" />
+        </Dialog>
+      )}
+    </section>
   );
 }

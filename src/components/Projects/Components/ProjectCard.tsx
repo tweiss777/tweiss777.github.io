@@ -1,76 +1,49 @@
-import "../../../scss/ProjectCard.scss";
-import "../../../scss/grid.scss"
-import { useState } from "react";
-import {GITHUB_ICON, WEBSITE_ICON} from "../../../data/iconLinks.ts";
+import type { Project } from '../../../data/projects';
+import Icon from '../../ui/Icon';
 
-interface IProps {
-    index: number;
-    title: string;
-    description: string;
-    repo?: string;
-    link?: string
-    linkText?: string;
-    bullets?: string[];
-}
+type ProjectCardProps = {
+  project: Project;
+};
 
-export default function ProjectCard({
-    index,
-    title,
-    description,
-    repo,
-    link,
-    linkText,
-    bullets,
-}: IProps) {
-    const [hover, setHover] = useState<boolean>(false);
-    return (
-        <div
-            onMouseEnter={() => setHover(true)}
-            onMouseLeave={() => setHover(false)}
-            className="project-card"
-        >
-            {hover && (
-                <div className={"hover-message"}>
-                    {repo && <a href={repo}>
-                        {linkText ?? "Go to Project"}
-                    </a>}
-                    {link && <a href={link}>
-                        {linkText ?? "Go to Website"}
-                    </a>}
-                </div>
-            )}
-            <div className="project-info">
-                <div className="project-info-number">{String(index).padStart(2, "0")}</div>
-                <h3 className="project-info-title">{title}</h3>
-                <p className="project-info-description">{description}</p>
-                {bullets && bullets.length > 0 && (
-                    <ul className="project-info-bullets">
-                        {bullets.map((bullet, i) => (
-                            <li key={i}>{bullet}</li>
-                        ))}
-                    </ul>
-                )}
-            </div>
-            <div className="row justify-end">
-                {repo && (
-                    <div className='link-container'>
-                        <img
-                            alt='repo-icon'
-                            className='link'
-                            src={GITHUB_ICON}
-                        />
-                    </div>
-                )}
-                {link && (
-                    <div className='link-container'>
-                        <img
-                            alt='link-icon'
-                            className='link'
-                            src={WEBSITE_ICON}
-                        />
-                    </div>
-                    )}
-            </div>
+export default function ProjectCard({ project }: ProjectCardProps) {
+  return (
+    <article className="surface-card flex flex-col gap-3 p-6 transition-colors hover:border-blue/40">
+      <div className="flex items-center justify-between gap-3">
+        <Icon name="folder" className="h-[22px] w-[22px] text-violet" />
+        <div className="flex gap-3.5 text-sm">
+          {project.repo && (
+            <a
+              href={project.repo}
+              target="_blank"
+              rel="noreferrer"
+              className="text-cyan transition-colors hover:text-white"
+              aria-label={`${project.title} source code`}
+            >
+              Code <span aria-hidden="true">↗</span>
+            </a>
+          )}
+          {project.link && (
+            <a
+              href={project.link}
+              target="_blank"
+              rel="noreferrer"
+              className="text-cyan transition-colors hover:text-white"
+              aria-label={`${project.title} live site`}
+            >
+              Live <span aria-hidden="true">↗</span>
+            </a>
+          )}
         </div>
-    );
+      </div>
+      <h3 className="font-display text-xl font-medium text-white">{project.title}</h3>
+      <p className="text-[15px] leading-6 text-mist/80">{project.description}</p>
+      <ul className="mt-auto flex flex-wrap gap-1.5 pt-1.5" role="list">
+        {project.tags.map((tag) => (
+          <li key={tag} className="chip px-2.5 py-[3px] text-xs">
+            {tag}
+          </li>
+        ))}
+      </ul>
+    </article>
+  );
 }

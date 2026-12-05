@@ -1,39 +1,28 @@
-import '../../../scss/BlogCard.scss';
-import { useState } from 'react';
-interface IProps {
-  index: number;
-  title: string;
-  img?: string;
-  link: string;
-  description: string;
-}
+import type { BlogPost } from '../../../data/blogs';
+import Icon from '../../ui/Icon';
 
-export default function BlogCard({ index, title, description, img, link }: IProps) {
-  const [hover, setHover] = useState<boolean>(false);
+type BlogCardProps = {
+  blog: BlogPost;
+};
 
+export default function BlogCard({ blog }: BlogCardProps) {
   return (
-    <div
-      onMouseEnter={() => setHover(true)}
-      onMouseLeave={() => setHover(false)}
-      className="blog-card"
+    <a
+      href={blog.link}
+      target="_blank"
+      rel="noreferrer"
+      className="group flex items-center gap-6 border-b border-white/[0.08] px-1 py-6 text-mist"
     >
-      {hover && (
-        <a href={link} target="_blank" rel="noopener noreferrer">
-          <div className="hover-message">
-            <h2>Click here to read</h2>
-          </div>
-        </a>
-      )}
-      <div className="blog-info">
-        <div className="blog-info-number">{String(index).padStart(2, "0")}</div>
-        {img && (
-          <div className="blog-info-img">
-            <img src={img} alt={title} />
-          </div>
-        )}
-        <h3 className="blog-info-title">{title}</h3>
-        <p className="blog-info-description">{description}</p>
+      <div className="flex min-w-0 flex-1 flex-col gap-1.5">
+        <h3 className="font-display text-[21px] font-medium text-white transition-colors group-hover:text-cyan">
+          {blog.title}
+        </h3>
+        <p className="text-[15px] leading-6 text-mist/75">{blog.description}</p>
       </div>
-    </div>
+      <Icon
+        name="arrow-up-right"
+        className="h-[22px] w-[22px] shrink-0 text-blue transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+      />
+    </a>
   );
 }

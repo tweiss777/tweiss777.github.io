@@ -1,24 +1,19 @@
-import ProjectCard from "./Components/ProjectCard";
-import ProjectCardGroup from "./Components/ProjectCardGroup";
-import ProjectsHeader from "./Components/ProjectsHeader";
-import {projects} from '../../data/projects.ts'
+import { projects } from '../../data/projects';
+import Reveal from '../ui/Reveal';
+import SectionHeading from '../ui/SectionHeading';
+import ProjectCard from './Components/ProjectCard';
 
 export default function Projects() {
-    return (
-        <>
-            <ProjectsHeader/>
-            <div>
-                <ProjectCardGroup>
-                    {projects.map((project, i) =>
-                        <ProjectCard
-                           index={i + 1} title={project.title}
-                           description={project.description}
-                           repo={project.repo ?? ''}
-                           link={project.link ?? ''}
-                        />
-                    )}
-                </ProjectCardGroup>
-            </div>
-        </>
-    );
+  return (
+    <section id="projects" className="section-shell" aria-labelledby="projects-title">
+      <Reveal>
+        <SectionHeading sectionNum="04 / projects" title="Things I've built" titleId="projects-title" />
+      </Reveal>
+      <Reveal className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+        {projects.map((project) => (
+          <ProjectCard key={project.title} project={project} />
+        ))}
+      </Reveal>
+    </section>
+  );
 }

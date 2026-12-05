@@ -1,37 +1,34 @@
-import "./App.css";
-import Navbar from "./components/Navbar/Navbar";
-import NavBarItem from "./components/Navbar/components/NavBarItem";
-import { routes } from "./routes/router";
-import { useLocation, useOutlet } from "react-router-dom";
-import { createRef } from "react";
-import TransitionWrapper from "./components/TransitionWrapper";
-import DimensionProvider from "./Contexts/DimensionProvider";
+import './App.css';
+import Navbar from './components/Navbar/Navbar';
+import About from './components/About/About';
+import Toolkit from './components/Toolkit/Toolkit';
+import Services from './components/Services/Services';
+import Experience from './components/Experience/Experience';
+import Projects from './components/Projects/Projects';
+import Blog from './components/Blog/Blog';
+import Contact from './components/Contact/Contact';
+import Footer from './components/Footer/Footer';
+
 function App() {
-  const outlet = useOutlet();
-  const { pathname } = useLocation();
-  const { nodeRef } = routes.find(
-    (route) => route.path === pathname,
-  ) ?? { nodeRef: createRef() };
-
-
   return (
     <>
-      <DimensionProvider>
-        <Navbar>
-          {routes.map((route) => (
-            <NavBarItem
-              selected={route.path === pathname}
-              key={route.path}
-              path={route.path}
-              name={route.name}
-            />
-          ))}
-        </Navbar>
-      </DimensionProvider>
-      <TransitionWrapper
-        nodeRef={nodeRef as React.RefObject<HTMLDivElement>}
-        outlet={outlet}
-      />
+      <a
+        href="#top"
+        className="fixed left-4 top-3 z-50 -translate-y-24 rounded-lg bg-cyan px-4 py-2 font-medium text-ink transition-transform focus:translate-y-0"
+      >
+        Skip to content
+      </a>
+      <Navbar />
+      <main id="top" className="mx-auto max-w-content px-6">
+        <About />
+        <Toolkit />
+        <Services />
+        <Experience />
+        <Projects />
+        <Blog />
+        <Contact />
+      </main>
+      <Footer />
     </>
   );
 }
