@@ -2,7 +2,7 @@ import { servicesOffered } from '../../data/servicesOffered';
 import Icon from '../ui/Icon';
 import Reveal from '../ui/Reveal';
 import type { JSX } from 'react';
-
+const email = 'tweiss747@gmail.com';
 export default function Contact(): JSX.Element {
   return (
     <section id="contact" className="scroll-mt-[72px] pb-24 pt-6" aria-labelledby="contact-title">
@@ -20,7 +20,7 @@ export default function Contact(): JSX.Element {
           </p>
           <div className="mt-1.5 flex flex-wrap justify-center gap-3">
             <a
-              href="https://www.linkedin.com/in/teeweiss/"
+              href={`mailto:${email}`}
               target="_blank"
               rel="noreferrer"
               className="button-primary"
