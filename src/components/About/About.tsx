@@ -3,8 +3,7 @@ import Reveal from '../ui/Reveal';
 import SocialLinks from '../ui/SocialLinks';
 import type { JSX } from 'react';
 
-const résuméUrl = 'https://drive.google.com/file/d/1a1qD9HNSTm7KKGo3b8l8llN_NdgD4lJA/view';
-
+const résuméUrl = 'https://drive.google.com/uc?export=download&id=1LLvmJJiBMGUD4teuvr6MNZJzjyaiectd';
 const stack = ['React', 'Node.js', 'TypeScript', 'AWS'];
 const building = ['Applications', 'AI integrations'];
 
