@@ -1,7 +1,8 @@
 import { socialLinks } from '../../data/socialLinks';
 import Icon from './Icon';
+import type { JSX } from 'react';
 
-export default function SocialLinks() {
+export default function SocialLinks(): JSX.Element {
   return (
     <div className="flex flex-wrap gap-3">
       {socialLinks.map((link) => (

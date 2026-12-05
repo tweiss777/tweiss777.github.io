@@ -1,7 +1,15 @@
-import "../../../scss/WorkCard.scss";
-import { JSX } from "react";
-import useScrollTrigger from "../../../hooks/useScrollTrigger.ts";
-import {CSSTransition} from "react-transition-group";
+import '../../../scss/WorkCard.scss';
+import { JSX } from 'react';
+import useScrollTrigger from '../../../hooks/useScrollTrigger.ts';
+import { CSSTransition } from 'react-transition-group';
+interface Work {
+  name: string;
+  position: string;
+  date: string;
+  company_img: string;
+  description: JSX.Element | JSX.Element[] | null;
+}
+
 interface IProps {
   index: number;
   name: string;
@@ -10,7 +18,7 @@ interface IProps {
   company_img: string;
   cardMargin?: string;
   description?: JSX.Element | JSX.Element[];
-  handleOnClick: (work: any) => void;
+  handleOnClick: (work: Work) => void;
 }
 
 export default function WorkCard({
@@ -19,10 +27,10 @@ export default function WorkCard({
   position,
   date,
   company_img,
-  cardMargin = "right",
+  cardMargin = 'right',
   description,
   handleOnClick,
-}: IProps) {
+}: IProps): JSX.Element {
   function onClickExperience() {
     const work = {
       name,
@@ -33,34 +41,29 @@ export default function WorkCard({
     };
     handleOnClick(work);
   }
-  const { ref, isVisible} = useScrollTrigger()
+  const { ref, isVisible } = useScrollTrigger();
   return (
-      <CSSTransition
-          timeout={400}
-          in={isVisible}
-          nodeRef={ref}
-          classNames="slide"
-          >
-       <div ref={ref} className='content'>
-         <div onClick={onClickExperience} className="work-card-container">
-           <div className="work-card-dot"></div>
-           <div className={`work-card-date date-${cardMargin}`}>
-             <h2>{date}</h2>
-           </div>
-           <div className={`work-card position-${cardMargin}`}>
-             <div className="work-card-content">
-               <div className="work-card-img">
-                 <img src={company_img} alt={name} />
-               </div>
-               <div className="work-card-text">
-                 <div className="work-card-number">{String(index).padStart(2, "0")}</div>
-                 <h1>{name}</h1>
-                 <h2>{position}</h2>
-               </div>
-             </div>
-           </div>
-         </div>
-       </div>
-      </CSSTransition>
+    <CSSTransition timeout={400} in={isVisible} nodeRef={ref} classNames="slide">
+      <div ref={ref} className="content">
+        <div onClick={onClickExperience} className="work-card-container">
+          <div className="work-card-dot"></div>
+          <div className={`work-card-date date-${cardMargin}`}>
+            <h2>{date}</h2>
+          </div>
+          <div className={`work-card position-${cardMargin}`}>
+            <div className="work-card-content">
+              <div className="work-card-img">
+                <img src={company_img} alt={name} />
+              </div>
+              <div className="work-card-text">
+                <div className="work-card-number">{String(index).padStart(2, '0')}</div>
+                <h1>{name}</h1>
+                <h2>{position}</h2>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </CSSTransition>
   );
 }

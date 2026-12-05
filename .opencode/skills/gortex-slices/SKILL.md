@@ -1,6 +1,6 @@
 ---
 name: gortex-slices
-description: "Work in the slices area — 5 symbols across 1 files (100% cohesion)"
+description: 'Work in the slices area — 5 symbols across 1 files (100% cohesion)'
 ---
 
 # slices
@@ -10,12 +10,13 @@ description: "Work in the slices area — 5 symbols across 1 files (100% cohesio
 ## When to Use
 
 Use this skill when working on files in:
+
 - `src/slices/dimension.slice.ts`
 
 ## Key Files
 
-| File | Symbols |
-|------|---------|
+| File                            | Symbols                                                                    |
+| ------------------------------- | -------------------------------------------------------------------------- |
 | `src/slices/dimension.slice.ts` | state, state, Dimension, dimensionSlice.setWidth, dimensionSlice.setHeight |
 
 ## How to Explore

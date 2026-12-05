@@ -1,11 +1,12 @@
 import { useEffect, useRef, type ReactNode } from 'react';
+import type { JSX } from 'react';
 
 type RevealProps = {
   children: ReactNode;
   className?: string;
 };
 
-export default function Reveal({ children, className = '' }: RevealProps) {
+export default function Reveal({ children, className = '' }: RevealProps): JSX.Element {
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {

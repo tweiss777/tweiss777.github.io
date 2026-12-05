@@ -1,6 +1,6 @@
 ---
 name: gortex-experience-components-3-dirs
-description: "Work in the Experience/Components +3 dirs area — 11 symbols across 5 files (93% cohesion)"
+description: 'Work in the Experience/Components +3 dirs area — 11 symbols across 5 files (93% cohesion)'
 ---
 
 # Experience/Components +3 dirs
@@ -10,6 +10,7 @@ description: "Work in the Experience/Components +3 dirs area — 11 symbols acro
 ## When to Use
 
 Use this skill when working on files in:
+
 - `external-call::dep:../../data/workExperience`
 - `src/components/DetailedWorkExperience/DetailedWorkExperience.tsx`
 - `src/components/Experience/Components/ExperienceHeader.tsx`
@@ -18,13 +19,13 @@ Use this skill when working on files in:
 
 ## Key Files
 
-| File | Symbols |
-|------|---------|
-| `external-call::dep:../../data/workExperience` | ../../data/workExperience |
-| `src/components/DetailedWorkExperience/DetailedWorkExperience.tsx` | props, IProps, DetailedWorkExperience |
-| `src/components/Experience/Components/ExperienceHeader.tsx` | ExperienceHeader |
-| `src/components/Experience/Components/WorkCardGroup.tsx` | WorkCardGroup |
-| `src/components/Experience/Experience.tsx` | work, handleOnClick, Experience, setCurrentWork, currentWork |
+| File                                                               | Symbols                                                      |
+| ------------------------------------------------------------------ | ------------------------------------------------------------ |
+| `external-call::dep:../../data/workExperience`                     | ../../data/workExperience                                    |
+| `src/components/DetailedWorkExperience/DetailedWorkExperience.tsx` | props, IProps, DetailedWorkExperience                        |
+| `src/components/Experience/Components/ExperienceHeader.tsx`        | ExperienceHeader                                             |
+| `src/components/Experience/Components/WorkCardGroup.tsx`           | WorkCardGroup                                                |
+| `src/components/Experience/Experience.tsx`                         | work, handleOnClick, Experience, setCurrentWork, currentWork |
 
 ## Entry Points
 

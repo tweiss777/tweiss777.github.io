@@ -1,4 +1,5 @@
 import type { ReactNode, SVGProps } from 'react';
+import type { JSX } from 'react';
 
 export type IconName =
   | 'arrow-up-right'
@@ -168,7 +169,7 @@ const paths: Record<IconName, ReactNode> = {
   ),
 };
 
-export default function Icon({ name, className = '', ...props }: IconProps) {
+export default function Icon({ name, className = '', ...props }: IconProps): JSX.Element {
   return (
     <svg
       aria-hidden="true"

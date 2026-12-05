@@ -2,8 +2,9 @@ import { servicesOffered } from '../../data/servicesOffered';
 import Reveal from '../ui/Reveal';
 import SectionHeading from '../ui/SectionHeading';
 import ServiceCard from './Components/ServiceCard';
+import type { JSX } from 'react';
 
-export default function Services() {
+export default function Services(): JSX.Element {
   return (
     <section id="services" className="section-shell" aria-labelledby="services-title">
       <Reveal>

@@ -1,6 +1,7 @@
 import type { ToolkitGroup } from '../../data/toolkit';
 import Icon, { type IconName } from '../ui/Icon';
 import ToolIcon from './ToolIcon';
+import type { JSX } from 'react';
 
 const groupIcons: Record<ToolkitGroup['icon'], IconName> = {
   frontend: 'monitor',
@@ -16,7 +17,7 @@ type ToolkitCardProps = {
   group: ToolkitGroup;
 };
 
-export default function ToolkitCard({ group }: ToolkitCardProps) {
+export default function ToolkitCard({ group }: ToolkitCardProps): JSX.Element {
   return (
     <article className="surface-card flex flex-col gap-4 p-6">
       <h3 className="flex items-center gap-3 font-display text-xl font-medium text-white">

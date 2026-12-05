@@ -1,4 +1,9 @@
-import { DimensionContext } from "../Contexts/DimensionProvider";
+import { DimensionContext } from '../Contexts/DimensionProvider';
 import { useContext } from 'react';
 
-export const useDimensions = () => useContext(DimensionContext);
+type Dimension = {
+  width: number;
+  height: number;
+};
+
+export const useDimensions = (): Dimension => useContext(DimensionContext);

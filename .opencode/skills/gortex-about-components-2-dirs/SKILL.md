@@ -1,6 +1,6 @@
 ---
 name: gortex-about-components-2-dirs
-description: "Work in the About/components +2 dirs area — 10 symbols across 4 files (97% cohesion)"
+description: 'Work in the About/components +2 dirs area — 10 symbols across 4 files (97% cohesion)'
 ---
 
 # About/components +2 dirs
@@ -10,6 +10,7 @@ description: "Work in the About/components +2 dirs area — 10 symbols across 4 
 ## When to Use
 
 Use this skill when working on files in:
+
 - `src/components/About/components/LinkCard.tsx`
 - `src/components/About/components/Links.tsx`
 - `src/components/Navbar/Navbar.tsx`
@@ -17,12 +18,12 @@ Use this skill when working on files in:
 
 ## Key Files
 
-| File | Symbols |
-|------|---------|
-| `src/components/About/components/LinkCard.tsx` | LinkCard |
-| `src/components/About/components/Links.tsx` | Links |
-| `src/components/Navbar/Navbar.tsx` | isMobile, navbarRef, width, Navbar, collapsed, ... |
-| `src/hooks/useDimensions.ts` | useDimensions |
+| File                                           | Symbols                                            |
+| ---------------------------------------------- | -------------------------------------------------- |
+| `src/components/About/components/LinkCard.tsx` | LinkCard                                           |
+| `src/components/About/components/Links.tsx`    | Links                                              |
+| `src/components/Navbar/Navbar.tsx`             | isMobile, navbarRef, width, Navbar, collapsed, ... |
+| `src/hooks/useDimensions.ts`                   | useDimensions                                      |
 
 ## Entry Points
 

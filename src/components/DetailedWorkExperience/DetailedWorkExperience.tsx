@@ -1,11 +1,15 @@
 import type { ExperienceItem } from '../../data/experience';
+import type { JSX } from 'react';
 
 type DetailedWorkExperienceProps = {
   work: ExperienceItem;
   titleId: string;
 };
 
-export default function DetailedWorkExperience({ work, titleId }: DetailedWorkExperienceProps) {
+export default function DetailedWorkExperience({
+  work,
+  titleId,
+}: DetailedWorkExperienceProps): JSX.Element {
   return (
     <div>
       <header className="flex flex-wrap items-start justify-between gap-5 border-b border-white/[0.08] pb-6">

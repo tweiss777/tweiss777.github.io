@@ -1,6 +1,6 @@
 ---
 name: gortex-3-dirs-app
-description: "Work in the . +3 dirs · App area — 8 symbols across 4 files (82% cohesion)"
+description: 'Work in the . +3 dirs · App area — 8 symbols across 4 files (82% cohesion)'
 ---
 
 # . +3 dirs · App
@@ -10,6 +10,7 @@ description: "Work in the . +3 dirs · App area — 8 symbols across 4 files (82
 ## When to Use
 
 Use this skill when working on files in:
+
 - ``
 - `src/App.tsx`
 - `src/components/Navbar/components/NavBarItem.tsx`
@@ -17,12 +18,12 @@ Use this skill when working on files in:
 
 ## Key Files
 
-| File | Symbols |
-|------|---------|
-| `` | find |
-| `src/App.tsx` | pathname, outlet, App, nodeRef |
-| `src/components/Navbar/components/NavBarItem.tsx` | NavBarItem |
-| `src/components/TransitionWrapper.tsx` | location, TransitionWrapper |
+| File                                              | Symbols                        |
+| ------------------------------------------------- | ------------------------------ |
+| ``                                                | find                           |
+| `src/App.tsx`                                     | pathname, outlet, App, nodeRef |
+| `src/components/Navbar/components/NavBarItem.tsx` | NavBarItem                     |
+| `src/components/TransitionWrapper.tsx`            | location, TransitionWrapper    |
 
 ## Entry Points
 

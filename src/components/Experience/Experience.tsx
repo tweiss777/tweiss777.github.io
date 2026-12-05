@@ -5,8 +5,9 @@ import Reveal from '../ui/Reveal';
 import SectionHeading from '../ui/SectionHeading';
 import DetailedWorkExperience from '../DetailedWorkExperience/DetailedWorkExperience';
 import ExperienceCard from './Components/ExperienceCard';
+import type { JSX } from 'react';
 
-export default function Experience() {
+export default function Experience(): JSX.Element {
   const [currentWork, setCurrentWork] = useState<ExperienceItem | null>(null);
 
   return (

@@ -2,10 +2,7 @@
   "$schema": "https://opencode.ai/config.json",
   "mcp": {
     "gortex": {
-      "command": [
-        "gortex",
-        "mcp"
-      ],
+      "command": ["gortex", "mcp"],
       "enabled": true,
       "type": "local"
     }

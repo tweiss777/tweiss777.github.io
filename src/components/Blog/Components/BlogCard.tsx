@@ -1,11 +1,12 @@
 import type { BlogPost } from '../../../data/blogs';
 import Icon from '../../ui/Icon';
+import type { JSX } from 'react';
 
 type BlogCardProps = {
   blog: BlogPost;
 };
 
-export default function BlogCard({ blog }: BlogCardProps) {
+export default function BlogCard({ blog }: BlogCardProps): JSX.Element {
   return (
     <a
       href={blog.link}

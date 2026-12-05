@@ -1,6 +1,6 @@
 ---
 name: gortex-components-modal
-description: "Work in the components/Modal area — 3 symbols across 1 files (77% cohesion)"
+description: 'Work in the components/Modal area — 3 symbols across 1 files (77% cohesion)'
 ---
 
 # components/Modal
@@ -10,12 +10,13 @@ description: "Work in the components/Modal area — 3 symbols across 1 files (77
 ## When to Use
 
 Use this skill when working on files in:
+
 - `src/components/Modal/Modal.tsx`
 
 ## Key Files
 
-| File | Symbols |
-|------|---------|
+| File                             | Symbols                      |
+| -------------------------------- | ---------------------------- |
 | `src/components/Modal/Modal.tsx` | closeModal, closeOnEscape, e |
 
 ## Entry Points

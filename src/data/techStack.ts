@@ -16,7 +16,7 @@ const techStack: ITechStack[] = [
   },
   {
     name: 'Python',
-    img: 'https://tals-assets.s3.us-east-1.amazonaws.com/portfolio-assets/python.svg'
+    img: 'https://tals-assets.s3.us-east-1.amazonaws.com/portfolio-assets/python.svg',
   },
   {
     img: 'https://tals-assets.s3.us-east-1.amazonaws.com/portfolio-assets/MongoDB_Logo.svg',
@@ -29,21 +29,21 @@ const techStack: ITechStack[] = [
   },
   {
     name: 'PostgreSQL',
-    img: 'https://tals-assets.s3.us-east-1.amazonaws.com/portfolio-assets/postgresql.svg'
+    img: 'https://tals-assets.s3.us-east-1.amazonaws.com/portfolio-assets/postgresql.svg',
   },
   {
     name: 'Nest.js',
     img: 'https://tals-assets.s3.us-east-1.amazonaws.com/portfolio-assets/NestJS.svg',
   },
   {
-    img: 'https://tals-assets.s3.us-east-1.amazonaws.com/portfolio-assets/Salesforce.com_logo.svg'
+    img: 'https://tals-assets.s3.us-east-1.amazonaws.com/portfolio-assets/Salesforce.com_logo.svg',
   },
   {
     img: 'https://tals-assets.s3.us-east-1.amazonaws.com/portfolio-assets/aws-light.svg',
   },
   {
     name: 'Docker',
-    img: 'https://tals-assets.s3.us-east-1.amazonaws.com/portfolio-assets/97_Docker_logo_logos-1024.png'
+    img: 'https://tals-assets.s3.us-east-1.amazonaws.com/portfolio-assets/97_Docker_logo_logos-1024.png',
   },
 ];
 export default techStack;

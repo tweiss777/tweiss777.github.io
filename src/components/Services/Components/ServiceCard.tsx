@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 type ServiceCardProps = {
   index: number;
   title: string;
@@ -5,7 +6,12 @@ type ServiceCardProps = {
   bullets?: string[];
 };
 
-export default function ServiceCard({ index, title, description, bullets }: ServiceCardProps) {
+export default function ServiceCard({
+  index,
+  title,
+  description,
+  bullets,
+}: ServiceCardProps): JSX.Element {
   return (
     <article className="flex flex-col gap-2.5 bg-panel p-7">
       <div className="font-mono text-[13px] text-violet">{String(index).padStart(2, '0')}</div>

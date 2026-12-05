@@ -1,18 +1,23 @@
-import { useState, useEffect, useRef, useCallback } from "react";
-export default function useScrollTrigger(){
+import { useState, useEffect, useRef, useCallback } from 'react';
 
-    const [isVisible, setIsVisible] = useState(false)
-    const ref = useRef(null)
+type ScrollTrigger = {
+  ref: React.RefObject<HTMLDivElement | null>;
+  isVisible: boolean;
+};
 
-    const cb = useCallback((entries: any) => {
-        const [entry] = entries;
-        setIsVisible(entry.isIntersecting);
-    },[])
+export default function useScrollTrigger(): ScrollTrigger {
+  const [isVisible, setIsVisible] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
 
-    useEffect(() => {
-        const observer = new IntersectionObserver(cb, { threshold: 0.1 });
-        if (ref.current) observer.observe(ref.current);
-        return () => observer.disconnect();
-    }, [cb]);
-    return { ref, isVisible };
+  const cb = useCallback((entries: IntersectionObserverEntry[]) => {
+    const [entry] = entries;
+    setIsVisible(entry.isIntersecting);
+  }, []);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(cb, { threshold: 0.1 });
+    if (ref.current) observer.observe(ref.current);
+    return () => observer.disconnect();
+  }, [cb]);
+  return { ref, isVisible };
 }

@@ -1,11 +1,12 @@
 import type { ExperienceItem } from '../../../data/experience';
+import type { JSX } from 'react';
 
 type ExperienceCardProps = {
   work: ExperienceItem;
   onViewDetails: () => void;
 };
 
-export default function ExperienceCard({ work, onViewDetails }: ExperienceCardProps) {
+export default function ExperienceCard({ work, onViewDetails }: ExperienceCardProps): JSX.Element {
   const hasDetails = Boolean(work.details?.length) || work.highlights.length > 0;
 
   return (

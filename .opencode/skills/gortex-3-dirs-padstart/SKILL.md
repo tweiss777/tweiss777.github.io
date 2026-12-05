@@ -1,6 +1,6 @@
 ---
 name: gortex-3-dirs-padstart
-description: "Work in the . +3 dirs · padStart area — 10 symbols across 4 files (75% cohesion)"
+description: 'Work in the . +3 dirs · padStart area — 10 symbols across 4 files (75% cohesion)'
 ---
 
 # . +3 dirs · padStart
@@ -10,6 +10,7 @@ description: "Work in the . +3 dirs · padStart area — 10 symbols across 4 fil
 ## When to Use
 
 Use this skill when working on files in:
+
 - ``
 - `src/components/Blog/Components/BlogCard.tsx`
 - `src/components/Experience/Components/WorkCard.tsx`
@@ -17,12 +18,12 @@ Use this skill when working on files in:
 
 ## Key Files
 
-| File | Symbols |
-|------|---------|
-| `` | padStart |
-| `src/components/Blog/Components/BlogCard.tsx` | setHover, BlogCard, hover |
-| `src/components/Experience/Components/WorkCard.tsx` | work, WorkCard, isVisible, ref, onClickExperience |
-| `src/components/Services/Components/ServiceCard.tsx` | ServiceCard |
+| File                                                 | Symbols                                           |
+| ---------------------------------------------------- | ------------------------------------------------- |
+| ``                                                   | padStart                                          |
+| `src/components/Blog/Components/BlogCard.tsx`        | setHover, BlogCard, hover                         |
+| `src/components/Experience/Components/WorkCard.tsx`  | work, WorkCard, isVisible, ref, onClickExperience |
+| `src/components/Services/Components/ServiceCard.tsx` | ServiceCard                                       |
 
 ## Entry Points
 

@@ -1,4 +1,5 @@
 import './App.css';
+import type { JSX } from 'react';
 import Navbar from './components/Navbar/Navbar';
 import About from './components/About/About';
 import Toolkit from './components/Toolkit/Toolkit';
@@ -9,7 +10,7 @@ import Blog from './components/Blog/Blog';
 import Contact from './components/Contact/Contact';
 import Footer from './components/Footer/Footer';
 
-function App() {
+function App(): JSX.Element {
   return (
     <>
       <a

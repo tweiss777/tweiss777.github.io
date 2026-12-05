@@ -1,13 +1,14 @@
 import Icon from '../ui/Icon';
 import Reveal from '../ui/Reveal';
 import SocialLinks from '../ui/SocialLinks';
+import type { JSX } from 'react';
 
 const résuméUrl = 'https://drive.google.com/file/d/1a1qD9HNSTm7KKGo3b8l8llN_NdgD4lJA/view';
 
 const stack = ['React', 'Node.js', 'TypeScript', 'AWS'];
 const building = ['Applications', 'AI integrations'];
 
-export default function About() {
+export default function About(): JSX.Element {
   return (
     <section
       id="about"

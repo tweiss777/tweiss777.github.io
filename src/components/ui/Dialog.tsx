@@ -1,4 +1,5 @@
 import { useEffect, useRef, type ReactNode } from 'react';
+import type { JSX } from 'react';
 
 type DialogProps = {
   titleId: string;
@@ -16,7 +17,7 @@ function isOutside(event: PointerEvent, dialog: HTMLDialogElement) {
   );
 }
 
-export default function Dialog({ titleId, onClose, children }: DialogProps) {
+export default function Dialog({ titleId, onClose, children }: DialogProps): JSX.Element {
   const dialogRef = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {

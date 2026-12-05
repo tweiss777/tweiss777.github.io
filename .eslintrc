@@ -28,7 +28,8 @@
 
     // General formatting/best practice adjustments
     "indent": ["error", 2],
-    "quotes": ["error", "single"]
+    // allow double quotes when the string contains a single quote (matches prettier)
+    "quotes": ["error", "single", { "avoidEscape": true }]
   },
   "overrides": [
     {

@@ -1,9 +1,10 @@
-import "../../scss/ProgressBar.scss";
+import '../../scss/ProgressBar.scss';
+import type { JSX } from 'react';
 interface IProps {
   complete: number;
   name: string;
 }
-export default function ProgressBar({ complete, name }: IProps) {
+export default function ProgressBar({ complete, name }: IProps): JSX.Element {
   return (
     <div className="progress-bar-wrapper">
       {name && (
@@ -13,11 +14,7 @@ export default function ProgressBar({ complete, name }: IProps) {
         </div>
       )}
       <div className="progress-bar-container">
-        <div 
-          style={{ width: `${complete}%` }} 
-          className="progress"
-          data-value={complete}
-        ></div>
+        <div style={{ width: `${complete}%` }} className="progress" data-value={complete}></div>
       </div>
     </div>
   );

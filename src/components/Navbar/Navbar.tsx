@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import Icon from '../ui/Icon';
+import type { JSX } from 'react';
 
 const navItems = [
   { id: 'about', label: 'About' },
@@ -9,7 +10,7 @@ const navItems = [
   { id: 'writing', label: 'Writing' },
 ];
 
-export default function Navbar() {
+export default function Navbar(): JSX.Element {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('about');
   const headerRef = useRef<HTMLElement>(null);

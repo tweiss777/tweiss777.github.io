@@ -1,6 +1,6 @@
 ---
 name: gortex-3-dirs-techstack
-description: "Work in the . +3 dirs · TechStack area — 23 symbols across 4 files (94% cohesion)"
+description: 'Work in the . +3 dirs · TechStack area — 23 symbols across 4 files (94% cohesion)'
 ---
 
 # . +3 dirs · TechStack
@@ -10,6 +10,7 @@ description: "Work in the . +3 dirs · TechStack area — 23 symbols across 4 fi
 ## When to Use
 
 Use this skill when working on files in:
+
 - ``
 - `src/Contexts/DimensionProvider.tsx`
 - `src/components/About/components/TechStack.tsx`
@@ -17,12 +18,12 @@ Use this skill when working on files in:
 
 ## Key Files
 
-| File | Symbols |
-|------|---------|
-| `` | removeEventListener, addEventListener |
-| `src/Contexts/DimensionProvider.tsx` | handleResize, setDimensions, dimensions, DimensionProvider |
+| File                                            | Symbols                                                         |
+| ----------------------------------------------- | --------------------------------------------------------------- |
+| ``                                              | removeEventListener, addEventListener                           |
+| `src/Contexts/DimensionProvider.tsx`            | handleResize, setDimensions, dimensions, DimensionProvider      |
 | `src/components/About/components/TechStack.tsx` | handleMouseMove, setPosition, dragRef, isDragging, animate, ... |
-| `src/components/Modal/Modal.tsx` | Modal, setState, state |
+| `src/components/Modal/Modal.tsx`                | Modal, setState, state                                          |
 
 ## Entry Points
 

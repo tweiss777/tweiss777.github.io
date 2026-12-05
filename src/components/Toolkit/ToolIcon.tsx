@@ -1,6 +1,7 @@
 import Icon, { type IconName } from '../ui/Icon';
 import type { Tool } from '../../data/toolkit';
 import { toolIcons } from './devicons';
+import type { JSX } from 'react';
 
 const customIcons: Record<NonNullable<Tool['customIcon']>, IconName> = {
   mcp: 'plug',
@@ -18,7 +19,7 @@ type ToolIconProps = {
   tool: Tool;
 };
 
-export default function ToolIcon({ tool }: ToolIconProps) {
+export default function ToolIcon({ tool }: ToolIconProps): JSX.Element | null {
   if (tool.icon) {
     return (
       <img src={toolIcons[tool.icon]} alt="" className="h-4 w-4 object-contain" loading="lazy" />

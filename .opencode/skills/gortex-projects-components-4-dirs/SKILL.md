@@ -1,6 +1,6 @@
 ---
 name: gortex-projects-components-4-dirs
-description: "Work in the Projects/Components +4 dirs area — 10 symbols across 8 files (75% cohesion)"
+description: 'Work in the Projects/Components +4 dirs area — 10 symbols across 8 files (75% cohesion)'
 ---
 
 # Projects/Components +4 dirs
@@ -10,6 +10,7 @@ description: "Work in the Projects/Components +4 dirs area — 10 symbols across
 ## When to Use
 
 Use this skill when working on files in:
+
 - ``
 - `src/components/Blog/Blog.tsx`
 - `src/components/Blog/Components/BlogCardGroup.tsx`
@@ -21,16 +22,16 @@ Use this skill when working on files in:
 
 ## Key Files
 
-| File | Symbols |
-|------|---------|
-| `` | map |
-| `src/components/Blog/Blog.tsx` | Blog |
-| `src/components/Blog/Components/BlogCardGroup.tsx` | BlogCardGroup |
-| `src/components/Blog/Components/BlogHeader.tsx` | BlogHeader |
-| `src/components/Projects/Components/ProjectCard.tsx` | ProjectCard, hover, setHover |
-| `src/components/Projects/Components/ProjectCardGroup.tsx` | ProjectCardGroup |
-| `src/components/Projects/Components/ProjectsHeader.tsx` | ProjectsHeader |
-| `src/components/Projects/Projects.tsx` | Projects |
+| File                                                      | Symbols                      |
+| --------------------------------------------------------- | ---------------------------- |
+| ``                                                        | map                          |
+| `src/components/Blog/Blog.tsx`                            | Blog                         |
+| `src/components/Blog/Components/BlogCardGroup.tsx`        | BlogCardGroup                |
+| `src/components/Blog/Components/BlogHeader.tsx`           | BlogHeader                   |
+| `src/components/Projects/Components/ProjectCard.tsx`      | ProjectCard, hover, setHover |
+| `src/components/Projects/Components/ProjectCardGroup.tsx` | ProjectCardGroup             |
+| `src/components/Projects/Components/ProjectsHeader.tsx`   | ProjectsHeader               |
+| `src/components/Projects/Projects.tsx`                    | Projects                     |
 
 ## Entry Points
 

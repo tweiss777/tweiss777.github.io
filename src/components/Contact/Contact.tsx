@@ -1,8 +1,9 @@
 import { servicesOffered } from '../../data/servicesOffered';
 import Icon from '../ui/Icon';
 import Reveal from '../ui/Reveal';
+import type { JSX } from 'react';
 
-export default function Contact() {
+export default function Contact(): JSX.Element {
   return (
     <section id="contact" className="scroll-mt-[72px] pb-24 pt-6" aria-labelledby="contact-title">
       <Reveal>

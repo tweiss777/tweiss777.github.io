@@ -1,4 +1,5 @@
 import '../../../scss/Services.scss';
+import type { JSX } from 'react';
 
 interface IProps {
   title: string;
@@ -6,7 +7,7 @@ interface IProps {
   children: React.ReactNode;
 }
 
-export default function ServicesGroup({ title, closing, children }: IProps) {
+export default function ServicesGroup({ title, closing, children }: IProps): JSX.Element {
   return (
     <section className="services-section">
       <h2 className="services-title">{title}</h2>

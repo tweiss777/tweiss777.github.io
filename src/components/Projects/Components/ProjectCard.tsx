@@ -1,11 +1,12 @@
 import type { Project } from '../../../data/projects';
 import Icon from '../../ui/Icon';
+import type { JSX } from 'react';
 
 type ProjectCardProps = {
   project: Project;
 };
 
-export default function ProjectCard({ project }: ProjectCardProps) {
+export default function ProjectCard({ project }: ProjectCardProps): JSX.Element {
   return (
     <article className="surface-card flex flex-col gap-3 p-6 transition-colors hover:border-blue/40">
       <div className="flex items-center justify-between gap-3">

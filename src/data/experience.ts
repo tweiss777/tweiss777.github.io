@@ -34,13 +34,13 @@ export const experience: ExperienceItem[] = [
           'Developed and maintained React components, pages, and custom hooks using SCSS and TypeScript.',
           'Wrote custom service functions to interact with a backend hosted on Azure.',
           'Leveraged Tailwind CSS to customize and style internal applications and responsive pages, prioritizing mobile-first usability and ensuring consistency across devices.',
-          'Deployed and developed Lightning Web Components (LWC) on Salesforce using Salesforce\'s UI libraries to create custom UIs, dashboards, and quick actions.',
+          "Deployed and developed Lightning Web Components (LWC) on Salesforce using Salesforce's UI libraries to create custom UIs, dashboards, and quick actions.",
         ],
       },
       {
         heading: 'Backend',
         items: [
-          'Migrated the financial market system\'s backend from Azure Functions to AWS ECS and built a scalable API following the REST architecture using Node.js, NestJS, and MongoDB with Mongoose.',
+          "Migrated the financial market system's backend from Azure Functions to AWS ECS and built a scalable API following the REST architecture using Node.js, NestJS, and MongoDB with Mongoose.",
           'Implemented routes, middleware, guards, validation, and database querying.',
           'Wrote and debugged serverless functions using AWS Lambda for cron jobs, webhooks, and third-party integrations.',
           'Enhanced automated Salesforce workflows by developing custom Apex classes and triggers, enabling seamless database event handling and integrating business logic with Lightning Web Components.',

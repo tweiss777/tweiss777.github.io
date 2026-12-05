@@ -1,6 +1,6 @@
 ---
 name: gortex-data-6-dirs
-description: "Work in the data +6 dirs area — 21 symbols across 9 files (92% cohesion)"
+description: 'Work in the data +6 dirs area — 21 symbols across 9 files (92% cohesion)'
 ---
 
 # data +6 dirs
@@ -10,6 +10,7 @@ description: "Work in the data +6 dirs area — 21 symbols across 9 files (92% c
 ## When to Use
 
 Use this skill when working on files in:
+
 - `external-call::dep:../../data/skills`
 - `external-call::dep:../../data/techStack`
 - `src/components/About/About.tsx`
@@ -22,17 +23,17 @@ Use this skill when working on files in:
 
 ## Key Files
 
-| File | Symbols |
-|------|---------|
-| `external-call::dep:../../data/skills` | ../../data/skills |
-| `external-call::dep:../../data/techStack` | ../../data/techStack |
-| `src/components/About/About.tsx` | About, techRef, skillsRef, servicesRef, techVisible, ... |
-| `src/components/About/components/Info.tsx` | Info |
-| `src/components/About/components/TechStackCard.tsx` | TechStackCard |
-| `src/components/ProgressBar/ProgressBar.tsx` | ProgressBar |
-| `src/components/ProgressBarGroup/ProgressBarGroup.tsx` | ProgressBarGroup |
-| `src/components/Services/Components/ServicesGroup.tsx` | ServicesGroup |
-| `src/hooks/useScrollTrigger.ts` | useScrollTrigger, ref, cb, isVisible, setIsVisible |
+| File                                                   | Symbols                                                  |
+| ------------------------------------------------------ | -------------------------------------------------------- |
+| `external-call::dep:../../data/skills`                 | ../../data/skills                                        |
+| `external-call::dep:../../data/techStack`              | ../../data/techStack                                     |
+| `src/components/About/About.tsx`                       | About, techRef, skillsRef, servicesRef, techVisible, ... |
+| `src/components/About/components/Info.tsx`             | Info                                                     |
+| `src/components/About/components/TechStackCard.tsx`    | TechStackCard                                            |
+| `src/components/ProgressBar/ProgressBar.tsx`           | ProgressBar                                              |
+| `src/components/ProgressBarGroup/ProgressBarGroup.tsx` | ProgressBarGroup                                         |
+| `src/components/Services/Components/ServicesGroup.tsx` | ServicesGroup                                            |
+| `src/hooks/useScrollTrigger.ts`                        | useScrollTrigger, ref, cb, isVisible, setIsVisible       |
 
 ## Entry Points
 

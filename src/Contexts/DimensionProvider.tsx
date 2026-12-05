@@ -1,20 +1,21 @@
-import { createContext, useEffect, useState } from "react";
+import { createContext, useEffect, useState } from 'react';
+import type { JSX } from 'react';
 
 type Props = {
-    children: React.ReactNode | React.ReactNode[]
-}
+  children: React.ReactNode | React.ReactNode[];
+};
 
 type Dimension = {
-    width: number,
-    height: number
-}
+  width: number;
+  height: number;
+};
 
 export const DimensionContext = createContext<Dimension>({
-    width: 0,
-    height: 0,
-})
+  width: 0,
+  height: 0,
+});
 
-export default function DimensionProvider({ children }: Props) {
+export default function DimensionProvider({ children }: Props): JSX.Element {
   const [dimensions, setDimensions] = useState<Dimension>({
     width: window.innerWidth,
     height: window.innerHeight,
@@ -23,22 +24,17 @@ export default function DimensionProvider({ children }: Props) {
   useEffect(() => {
     let timeoutId: NodeJS.Timeout;
     function handleResize() {
-        clearTimeout(timeoutId);
-        timeoutId = setTimeout(() => {
-            setDimensions({
-                width: window.innerWidth,
-                height: window.innerHeight,
-            });
-        }, 1000);
+      clearTimeout(timeoutId);
+      timeoutId = setTimeout(() => {
+        setDimensions({
+          width: window.innerWidth,
+          height: window.innerHeight,
+        });
+      }, 1000);
     }
     window.addEventListener('resize', handleResize);
     return () => window.removeEventListener('resize', handleResize);
-}, []);
+  }, []);
 
-
-  return (
-    <DimensionContext.Provider value={dimensions}>
-      {children}
-    </DimensionContext.Provider>
-  );
+  return <DimensionContext.Provider value={dimensions}>{children}</DimensionContext.Provider>;
 }
