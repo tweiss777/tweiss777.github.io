@@ -24,7 +24,7 @@ export default function DetailedWorkExperience({
           <img
             src={work.logo}
             alt=""
-            className="h-16 w-20 rounded-lg bg-white/90 object-contain p-2"
+            className="h-16 w-20 rounded-lg bg-white/30 object-contain p-2"
           />
         )}
       </header>
