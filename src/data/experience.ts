@@ -64,11 +64,11 @@ export const experience: ExperienceItem[] = [
     logo: 'https://tals-assets.s3.us-east-1.amazonaws.com/portfolio-assets/5erslogo.svg',
     highlights: [
       'Architected and built the payment flow for trader purchases, handling post-payment processing through AWS Lambda webhooks as part of a 4-engineer team building a fintech platform for capital market dealers.',
-      'Migrated a large legacy codebase to Node.js, Express, React, Vue.js and TypeScript over about 12 weeks, improving performance, scalability and maintainability.',
-      'Managed both SQL (MySQL) and NoSQL (MongoDB) databases.',
-      'Revamped payment processors using AWS Lambda, integrating multiple payment APIs.',
-      'Implemented CI/CD pipelines with AWS, Docker and Git; used Jira for task tracking and S3 for cloud storage.',
-      'Helped grow the customer base from 40,000 to 60,000 by revamping key product features.',
+      'Migrated a large legacy codebase to Node.js, Express, React, Vue.js, and TypeScript over approximately 12 weeks, improving performance, scalability, and maintainability.',
+      'Managed both SQL (MySQL) and NoSQL (MongoDB) databases, adapting to project-specific needs.',
+      'Revamped payment processors using AWS Lambda, integrating multiple payment APIs for improved post-payment functionality.',
+      'Implemented CI/CD pipelines with AWS, Docker, and Git; utilized Jira for task tracking and S3 for cloud storage.',
+      'Contributed to increasing the customer base from 40,000 to 60,000 by revamping key product features.',
     ],
     details: [
       {
